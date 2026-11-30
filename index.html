@@ -1,172 +1,112 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-
-<html>
-
+<!DOCTYPE html>
+<html lang="nl">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-
-  <title>Home Page</title>
-
-
-
-  <meta name="keywords"
-    content="John Verberne, Freelancer, java, typscript, vue, , Nederland, Hoorn, 0229, IQ test BNN, BNN, nieuwe media, LEI, DECS, kwaliteitsystemen,  bron voor digitale media">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verberne bv — bron voor digitale media</title>
   <meta name="author" content="John Verberne - info@verbernebv.nl">
-
-  <meta name="description"
-    content="<Verberne bv/> - bron voor digitale media, nieuwe media freelancer voor concept ontwikkeling en systeem bouw oa: full stack Typescript, Vue, express, Mongodb">
-
-
-
-  <link href="rss/index.html" rel="alternate" title="RSS" type="application/rss+xml" />
-
-  <link rel="stylesheet" type="text/css" href="reset.css" />
-
-  <link rel="stylesheet" type="text/css" href="stylesheet.css" />
-
-
-
-  <script type="text/javascript" src="scripts/shCore.js"></script>
-
-  <script type="text/javascript" src="scripts/shBrushXml.js"></script>
-
-  <link type="text/css" rel="stylesheet" href="css/shCore.css" />
-
-  <link type="text/css" rel="stylesheet" href="css/shThemeDefault.css" />
-
-  <script type="text/javascript" src="scripts/dom-drag.js"></script>
-
-
-
+  <meta name="description" content="Verberne bv, bron voor digitale media. Kleinschalige onderneming voor ICT en nieuwe media: concept en maatwerk, full stack TypeScript, Vue, Express en MongoDB.">
+  <meta name="theme-color" content="#003b5a">
+  <link rel="stylesheet" href="site.css">
 </head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
 
-<body id="body">
-
-
-
-  <div class="art">
-
-    <img src="images/standaardbeeld.jpg" alt="impressie foto" />
-
+  <div class="backdrop" aria-hidden="true">
+    <img class="art" src="images/standaardbeeld.jpg" alt="">
   </div>
 
-
-
-  <div class="code">
-
-    <pre id="pre" class="brush: html;  toolbar: false;" style="display:none;"></pre>
-
-  </div>
-
-
-
-  <div id="main" class="main">
-
-
-
-    <div class="slider" id="dragger"><a href="#"><img src="images/splitlijn.gif" alt="" border="0" /></a></div>
-
-
-
-    <div class="top">
-
-      <div class="title">
-
-        <a href="index.html" class="title"><img src="images/verbernebv_logo.gif"
-            alt="verberne bv bron voor digitale media" border="0" /></a>
-
-      </div>
-
-
-
-      <div class="menu" id="nav">
-
+  <header class="top">
+    <div class="top-inner">
+      <a class="title" href="#home">
+        <img src="images/verbernebv_logo.gif" alt="Verberne bv, bron voor digitale media">
+      </a>
+      <nav id="nav" aria-label="Pagina">
         <ul>
-
-          <li class="selected"><a href="index.html">Home</a></li>
-
-          <li><a href="contact/index.html">Contact</a></li>
-
+          <li><a href="#home">Home</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-
-      </div>
-
+      </nav>
     </div>
+  </header>
 
+  <div class="sheet">
+    <main class="page" id="inhoud">
+      <section id="home" aria-labelledby="home-title">
+        <h1 id="home-title" class="visually-hidden">Verberne bv</h1>
+        <p class="kicker">Bron voor digitale media</p>
+        <div class="home-grid">
+          <div>
+            <p class="lead">
+              Verberne bv is een kleinschalige onderneming voor <span class="high">ICT</span> en <span class="high">nieuwe media</span>, met een grote hoeveelheid kennis en ervaring. Met actuele technieken worden oplossingen geboden voor iedere vraag. Online applicatie-maatwerk of tools voor soepele bedrijfsvoering?
+            </p>
+            <p>Verberne bv ontwikkelt het met plezier. Samen komen we tot het best passende formaat, voor gebruiker en organisatie.</p>
+            <a class="more" href="#contact">Naar contact <span aria-hidden="true">↓</span></a>
+          </div>
+          <aside class="sidebox">
+            <p>@johnverberne</p>
+            <ul class="stack">
+              <li>TypeScript</li>
+              <li>Vue</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
 
-
-    <div class="content">
-
-
-
-      <div class="maincontent">
-
-        Verberne bv is een kleinschalige onderneming voor <span class="high">ICT</span> en <span class="high">Nieuwe
-          media</span>, met een grote hoeveelheid kennis en ervaring. Met actuele technieken worden oplosssingen geboden
-        voor iedere vraag. Online applicatie maatwerk of tools voor soepele bedrijfsvoering?
-        <br /><br /> Verberne bv ontwikkelt het met plezier. Samen komen we tot het beste passende formaat, voor
-        gebruikers organisatie.
-
-
-
-      </div>
-
-
-
-      <div class="subcontent">
-
-        <div class="sidebox">@johnverberne</div>
-        <div class="sidebox"></div>
-      </div>
-    </div>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="high">Contact</h2>
+        <div class="contact-grid">
+          <address>
+            <p>
+              &lt;Verberne bv/&gt;<br>
+              Zevenster 14<br>
+              1625 MD Hoorn
+            </p>
+            <p>
+              John Verberne<br>
+              <a class="mail" href="mailto:john.verberne@gmail.com">john.verberne@gmail.com</a><br>
+              <a href="tel:+31622379779">T. +31 (0) 622 379 779</a>
+            </p>
+            <p>
+              KvK 37088400<br>
+              BTW NL808840551B01<br>
+              NL18 INGB 0008 4551 86
+            </p>
+          </address>
+          <aside class="sidebox">
+            <p>@johnverberne</p>
+            <p class="where">Hoorn</p>
+          </aside>
+        </div>
+        <p class="foot">&lt;Verberne bv/&gt; · bron voor digitale media</p>
+      </section>
+    </main>
   </div>
 
-  <script type="text/javascript">
+  <script>
+    (function () {
+      var homeLink = document.querySelector('#nav a[href="#home"]');
+      var contactLink = document.querySelector('#nav a[href="#contact"]');
+      var contact = document.getElementById("contact");
+      var header = document.querySelector(".top");
 
-    var main = document.getElementById("main");
+      function render() {
+        var line = header.getBoundingClientRect().bottom + 12;
+        var onContact = contact.getBoundingClientRect().top <= line;
+        document.body.dataset.page = onContact ? "contact" : "home";
+        document.title = onContact
+          ? "Contact — Verberne bv"
+          : "Verberne bv — bron voor digitale media";
+        homeLink.setAttribute("aria-current", onContact ? "false" : "true");
+        contactLink.setAttribute("aria-current", onContact ? "true" : "false");
+      }
 
-    Drag.init(main, null, 0, 900, 0, 0);
-
-    document.getElementById("main").style.left = 40;
-
+      render();
+      window.addEventListener("scroll", render, { passive: true });
+      window.addEventListener("resize", render);
+    })();
   </script>
-
-
-
-  <script type="text/javascript">
-
-    document.getElementById('pre').innerHTML = document.getElementById('body').innerHTML;
-
-    SyntaxHighlighter.all();
-
-  </script>
-
-
-
-  <script type="text/javascript">
-
-    var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-
-    document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-
-  </script>
-
-  <script type="text/javascript">
-
-    try {
-
-      var pageTracker = _gat._getTracker("UA-221422-6");
-
-      pageTracker._trackPageview();
-
-    } catch (err) { }</script>
-
-
-
 </body>
-
 </html>
-
-
-<!-- Localized -->
