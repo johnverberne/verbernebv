@@ -13,7 +13,7 @@
   <a class="skip" href="#inhoud">Naar de inhoud</a>
 
   <div class="backdrop" aria-hidden="true">
-    <img class="art" src="images/standaardbeeld.jpg" alt="">
+    <img class="art" id="art" alt="">
   </div>
 
   <header class="top">
@@ -102,6 +102,15 @@
         homeLink.setAttribute("aria-current", onContact ? "false" : "true");
         contactLink.setAttribute("aria-current", onContact ? "true" : "false");
       }
+
+      var backgrounds = [
+        "images/backgrounds/bg-1.jpg",
+        "images/backgrounds/bg-2.jpg",
+        "images/backgrounds/bg-3.jpg",
+        "images/backgrounds/bg-4.jpg",
+        "images/backgrounds/bg-5.jpg"
+      ];
+      document.getElementById("art").src = backgrounds[Math.floor(Math.random() * backgrounds.length)];
 
       render();
       window.addEventListener("scroll", render, { passive: true });

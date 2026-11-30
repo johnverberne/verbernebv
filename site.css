@@ -75,7 +75,15 @@ a:focus-visible {
 }
 
 .art {
-  display: none;
+  display: block;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 72px;
+  height: 100vh;
+  max-width: none;
+  object-fit: cover;
+  object-position: left center;
 }
 
 .top {
@@ -146,8 +154,8 @@ a:focus-visible {
 .sheet {
   position: relative;
   z-index: 1;
-  width: min(var(--column), calc(100% - 16px));
-  margin: var(--header-h) auto 24px;
+  width: min(var(--column), calc(100% - 88px));
+  margin: var(--header-h) auto 24px 12px;
   background: rgba(255, 255, 255, 0.94);
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 0;
@@ -343,22 +351,30 @@ body[data-page="contact"] .top {
   }
 }
 
+@media (min-width: 760px) {
+  .art {
+    width: 180px;
+  }
+
+  .sheet {
+    width: min(var(--column), calc(100% - 220px));
+    margin-left: auto;
+    margin-right: 28px;
+  }
+}
+
 @media (min-width: 1100px) {
   .art {
-    display: block;
-    position: fixed;
-    top: 0;
-    right: 0;
-    width: 220px;
-    height: 100vh;
-    max-width: none;
-    object-fit: cover;
-    object-position: left center;
-    opacity: 0.9;
+    width: 260px;
+    opacity: 0.95;
+  }
+
+  .sheet {
+    width: min(var(--column), calc(100% - 300px));
   }
 
   body[data-page="contact"] .art {
-    opacity: 0.45;
+    opacity: 0.55;
   }
 }
 
